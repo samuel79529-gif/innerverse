@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b20">
+<title>InnerVerse — Explore Your Inner World & Universe</title>
+<style>
+:root{--bg:#080a1c;--panel:rgba(19,24,55,.78);--text:#f5f4ff;--muted:#b9bddc;--cyan:#79e5ff;--violet:#b69aff;--pink:#ff9fd7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 15% 10%,#25205b 0,transparent 35%),radial-gradient(ellipse at 85% 30%,#142d55 0,transparent 35%),linear-gradient(160deg,#080a1c,#10122c 55%,#090b20);min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(2px 2px at 20% 30%,white 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,white 50%,transparent 60%),radial-gradient(1px 1px at 40% 80%,white 50%,transparent 60%),radial-gradient(2px 2px at 90% 70%,white 50%,transparent 60%);background-size:230px 190px,280px 220px,190px 240px,310px 260px}
+header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(18px,5vw,70px);border-bottom:1px solid #ffffff18;background:#080a1c99;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:white;font-weight:800;font-size:1.25rem;letter-spacing:.06em}.logo{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1px solid #9eeaff88;background:radial-gradient(circle,#51408c,#151b43 70%);box-shadow:0 0 22px #8e8aff55;font-size:25px}
+nav{display:flex;flex-wrap:wrap;gap:14px}nav a{color:var(--muted);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--cyan)}
+.hero{position:relative;z-index:1;text-align:center;padding:90px 20px 68px;max-width:980px;margin:auto}.eyebrow{color:var(--cyan);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:bold}.hero h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;margin:18px 0;background:linear-gradient(90deg,#fff,#a7eaff,#c6aaff,#fff);background-clip:text;color:transparent}.hero p{max-width:690px;margin:0 auto;color:var(--muted);font-size:1.12rem;line-height:1.7}.cta{display:inline-block;margin-top:28px;padding:13px 24px;border-radius:30px;color:#10132b;background:linear-gradient(90deg,var(--cyan),#c5b4ff);font-weight:bold;text-decoration:none;box-shadow:0 0 25px #7be5ff44}
+.section{position:relative;z-index:1;padding:25px 20px 75px;max-width:1120px;margin:auto}.section h2{text-align:center;font-size:2rem;margin:0 0 12px}.intro{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:650px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.card{min-height:225px;padding:25px 22px;border:1px solid #a6cfff35;border-radius:20px;background:linear-gradient(145deg,#20264fbb,#10142fdd);box-shadow:0 12px 35px #0003;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-6px);border-color:#8ceaffaa}.icon{font-size:2.3rem}.card h3{margin:15px 0 9px;font-size:1.2rem}.card p{margin:0;color:var(--muted);line-height:1.55;font-size:.95rem}.card a{display:inline-block;margin-top:17px;color:var(--cyan);text-decoration:none;font-weight:bold}
+.about{max-width:800px;margin:0 auto 70px;text-align:center;padding:32px 24px;border-radius:22px;background:#171b3acc;border:1px solid #ffffff20;position:relative;z-index:1}.about p{color:var(--muted);line-height:1.7}footer{position:relative;z-index:1;text-align:center;padding:28px 16px;color:#9fa5c8;border-top:1px solid #ffffff18;font-size:.9rem}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav{gap:10px}.hero{padding-top:65px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#"><span class="logo" aria-hidden="true">✧</span><span>INNERVERSE</span></a>
+<nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#growth">Growth</a><a href="#meditation">Meditation</a><a href="#ai">AI</a><a href="#mind">Mind</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">A journey beyond the ordinary</div>
+<h1>Explore Your Inner World &amp; Universe</h1>
+<p>Discover the cosmos, understand yourself, find stillness, and explore the possibilities of intelligence. Your journey begins within.</p>
+<a class="cta" href="#explore">Begin Exploring&nbsp; ✨</a>
+</section>
+<section class="section" id="explore">
+<h2>Explore InnerVerse</h2><p class="intro">Five gateways to curiosity, discovery, and a deeper understanding of life.</p>
+<div class="grid">
+<article class="card"><div class="icon">🌌</div><h3>Universe Explorer</h3><p>Journey through galaxies, stars, planets, and the mysteries of our vast universe.</p><a href="#about">Discover more →</a></article>
+<article class="card" id="growth"><div class="icon">🌱</div><h3>Personal Growth</h3><p>Build positive habits, develop confidence, and take small steps toward your goals.</p><a href="#about">Grow every day →</a></article>
+<article class="card" id="meditation"><div class="icon">🧘</div><h3>Meditation Space</h3><p>Pause, breathe, and make room for calm, focus, and peaceful moments.</p><a href="#about">Find stillness →</a></article>
+<article class="card" id="ai"><div class="icon">🤖</div><h3>AI Intelligence</h3><p>Explore artificial intelligence, new ideas, and the technology shaping tomorrow.</p><a href="#about">Explore AI →</a></article>
+<article class="card" id="mind"><div class="icon">🧠</div><h3>Mind Explorer</h3><p>Discover the human brain, memory, emotions, learning, and the science of the mind.</p><a href="#about">Understand the mind →</a></article>
+</div>
+</section>
+<section class="about" id="about"><h2>A universe of possibilities</h2><p>InnerVerse is a place for curious minds. Explore at your own pace, stay open to learning, and remember: every great discovery starts with a question.</p></section>
+</main>
+<footer>© <span id="year"></span> InnerVerse · Explore within. Discover beyond.</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
