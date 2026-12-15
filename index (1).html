@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07091c">
+<meta name="description" content="InnerVerse — Explore the universe within and beyond. Discover, learn, and transform.">
+<title>InnerVerse — Explore • Learn • Transform</title>
+<style>
+:root{--bg:#07091c;--text:#f7f5ff;--muted:#c4c5df;--blue:#39baff;--purple:#c45bff;--gold:#ffbd58}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 75% 20%,#32145d 0,transparent 34%),radial-gradient(ellipse at 15% 65%,#102b68 0,transparent 36%),linear-gradient(145deg,#050716,#0b1030 58%,#09071b);min-height:100vh}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:#060817eF;border-bottom:1px solid #7a5dcb55;backdrop-filter:blur(14px)}
+.nav{max-width:1200px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:800;letter-spacing:-1px;white-space:nowrap}
+.brand-name span{background:linear-gradient(90deg,#55c9ff,#d36bff,#ffbd58);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mark{width:48px;height:34px;flex:none}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;justify-content:center}
+nav a{font-size:13px;color:#deddf4;transition:.2s}
+nav a:hover{color:#71d7ff}
+.nav-cta,.button{display:inline-block;border:1px solid #bd69ff;border-radius:30px;padding:11px 19px;box-shadow:0 0 16px #a34dff55;color:white;font-weight:700}
+.hero{max-width:1200px;margin:auto;min-height:485px;padding:80px 24px 55px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:7%;top:25px;background:radial-gradient(circle,#fff8d5 0,#ffb84b 4%,#9a48ff 18%,#2e66d8 37%,transparent 69%);filter:blur(8px);opacity:.65;z-index:0}
+.hero-copy{position:relative;z-index:1}
+.eyebrow{color:#8fe1ff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(46px,7vw,82px);line-height:.98;margin:15px 0;background:linear-gradient(90deg,#fff 12%,#d58aff 55%,#67d8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{font-family:Georgia,serif;font-style:italic;font-size:clamp(21px,3vw,30px);margin:18px 0;color:#f2e9ff}
+.intro{max-width:570px;line-height:1.7;color:var(--muted);font-size:16px}
+.button{margin-top:17px;background:linear-gradient(100deg,#7435d9,#176fce);border:0;padding:14px 24px}
+.cosmos{position:relative;z-index:1;height:350px;display:grid;place-items:center}
+.orbit{width:min(340px,80vw);height:min(340px,80vw);border:1px solid #9d83ff88;border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 50px #834bff44,inset 0 0 45px #348bff22}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #66d9ff88;border-radius:50%;inset:32px;transform:rotate(-30deg) scaleY(.48)}
+.orbit:after{inset:0;transform:rotate(35deg) scaleY(.35);border-color:#ffc76b}
+.meditator{font-size:105px;filter:drop-shadow(0 0 22px #d36bff);z-index:1}
+.star{position:absolute;color:#fff7c9;text-shadow:0 0 12px #fff,0 0 25px #8e67ff;font-size:22px}
+.s1{top:25px;left:48px}.s2{right:30px;top:85px}.s3{bottom:32px;left:35px}
+.section{max-width:1200px;margin:0 auto;padding:30px 22px 65px}
+.section-heading{text-align:center;margin-bottom:28px}
+.section-heading h2{font-size:32px;margin:0 0 9px}
+.section-heading p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.card{min-height:245px;padding:24px 17px;text-align:center;border:1px solid var(--glow);border-radius:20px;background:linear-gradient(155deg,#ffffff0d,#10152fbb);box-shadow:0 0 22px color-mix(in srgb,var(--glow) 22%,transparent);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-7px);box-shadow:0 0 30px color-mix(in srgb,var(--glow) 40%,transparent)}
+.icon{font-size:43px;margin-bottom:12px;filter:drop-shadow(0 0 10px var(--glow))}
+.card h3{font-size:18px;margin:7px 0 10px}
+.card p{font-size:14px;line-height:1.55;color:#d0d1e7;min-height:44px}
+.card a{display:inline-block;margin-top:8px;color:var(--glow);font-weight:bold;font-size:14px}
+.quote{text-align:center;padding:0 20px 45px;color:#eee3ff;font:italic 22px Georgia,serif}
+footer{border-top:1px solid #7561b855;background:#050615aa;padding:23px 20px;color:#b9bad2;font-size:13px}
+.footer-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footer-links{display:flex;gap:18px}
+footer a:hover{color:white}
+@media(max-width:900px){.nav{flex-wrap:wrap;justify-content:center}nav{order:3;width:100%;gap:14px}.hero{grid-template-columns:1fr;text-align:center;padding-top:55px}.intro{margin:auto}.cosmos{height:300px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.brand{font-size:22px}.nav-cta{display:none}nav{gap:11px}nav a{font-size:12px}.hero{padding:48px 18px 35px}.cosmos{height:260px}.orbit{width:245px;height:245px}.meditator{font-size:80px}.cards{grid-template-columns:1fr}.card{min-height:210px}.section-heading h2{font-size:27px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a class="brand" href="#home" aria-label="InnerVerse home">
+   <svg class="mark" viewBox="0 0 100 65" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#39c7ff"/><stop offset=".52" stop-color="#b65bff"/><stop offset="1" stop-color="#ffc04d"/></linearGradient></defs><path d="M50 32.5C29 4 4 12 4 32.5S29 61 50 32.5 96 4 96 32.5 71 61 50 32.5Z" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="32.5" r="5" fill="#fff"/></svg>
+   <span class="brand-name">Inner<span>Verse</span></span>
+  </a>
+  <nav aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#universe">Universe</a><a href="#growth">Personal Growth</a><a href="#meditation">Meditation</a><a href="#ai">AI</a><a href="#mind">Mind Explorer</a>
+  </nav>
+  <a class="nav-cta" href="#explore">Explore More →</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow">Explore • Learn • Transform</div>
+  <h1>Welcome to<br>InnerVerse</h1>
+  <div class="tagline">Explore the Universe Within and Beyond...</div>
+  <p class="intro">A journey of knowledge, peace and limitless possibilities — where science meets wonder, and curiosity leads to transformation.</p>
+  <a class="button" href="#explore">✦ Begin Your Journey&nbsp; →</a>
+ </div>
+ <div class="cosmos" aria-label="A person meditating among cosmic orbits">
+  <div class="orbit"><span class="meditator">🧘</span><span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span></div>
+ </div>
+</section>
+<section class="section" id="explore">
+ <div class="section-heading"><h2>Explore Your Inner & Outer Universe</h2><p>Five paths to discover something extraordinary.</p></div>
+ <div class="cards">
+  <article class="card" id="universe" style="--glow:#36aaff"><div class="icon">🪐</div><h3>Universe Explorer</h3><p>Discover the mysteries of galaxies, stars and the cosmos.</p><a href="#universe">Explore →</a></article>
+  <article class="card" id="growth" style="--glow:#5cff9a"><div class="icon">🌱</div><h3>Personal Growth</h3><p>Unlock your potential and build better daily habits.</p><a href="#growth">Grow →</a></article>
+  <article class="card" id="meditation" style="--glow:#d66aff"><div class="icon">🧘</div><h3>Meditation Space</h3><p>Find calm, practice mindfulness and make room for peace.</p><a href="#meditation">Meditate →</a></article>
+  <article class="card" id="ai" style="--glow:#27dfff"><div class="icon">🤖</div><h3>AI Intelligence</h3><p>Explore artificial intelligence and how it shapes our world.</p><a href="#ai">Learn →</a></article>
+  <article class="card" id="mind" style="--glow:#ffad4c"><div class="icon">🧠</div><h3>Mind Explorer</h3><p>Understand the human mind, thoughts and awareness.</p><a href="#mind">Discover →</a></article>
+ </div>
+</section>
+<div class="quote">“A peaceful mind creates a beautiful life.”</div>
+</main>
+<footer><div class="footer-inner"><div>∞ &nbsp; <strong>InnerVerse</strong> &nbsp; © 2026 InnerVerse. All rights reserved.</div><div class="footer-links"><a href="#home">About</a><a href="#home">Privacy</a><a href="mailto:hello@innerverse.example">Contact</a></div></div></footer>
+</body>
+</html>
